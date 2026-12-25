@@ -1,11 +1,12 @@
 {
     "exportFormatVersion": 2,
-    "exportTime": "2026-11-22 15:47:55",
+    "exportTime": "2026-12-25 14:24:33",
     "containerVersion": {
-        "path": "accounts/6406926560/containers/288067548/versions/0",
+        "path": "accounts/6406926560/containers/288067548/versions/5",
         "accountId": "6406926560",
         "containerId": "288067548",
-        "containerVersionId": "0",
+        "containerVersionId": "5",
+        "name": "P1 – poprawka GA4 ID i usunięcie duplikatu",
         "container": {
             "path": "accounts/6406926560/containers/288067548",
             "accountId": "6406926560",
@@ -405,32 +406,6 @@
             {
                 "accountId": "6406926560",
                 "containerId": "288067548",
-                "tagId": "18",
-                "name": "Google Analytics G-EV6PLDTL68",
-                "type": "dest_ga",
-                "parameter": [
-                    {
-                        "type": "BOOLEAN",
-                        "key": "ignoreDupeGtagConfigCalls",
-                        "value": "false"
-                    },
-                    {
-                        "type": "TEMPLATE",
-                        "key": "destinationId",
-                        "value": "G-EV6PLDTL68"
-                    }
-                ],
-                "fingerprint": "1795274763010",
-                "firingTriggerId": [
-                    "2147479573"
-                ],
-                "consentSettings": {
-                    "consentStatus": "NOT_SET"
-                }
-            },
-            {
-                "accountId": "6406926560",
-                "containerId": "288067548",
                 "tagId": "23",
                 "name": "Clarity – Official",
                 "type": "cvt_MQDKZ",
@@ -720,10 +695,10 @@
                     {
                         "type": "TEMPLATE",
                         "key": "value",
-                        "value": "G-QCX3G9KSPC"
+                        "value": "G-EV6PLDTL68"
                     }
                 ],
-                "fingerprint": "1795270537508",
+                "fingerprint": "1798208257260",
                 "formatValue": {}
             },
             {
@@ -811,8 +786,8 @@
                 "name": "Event"
             }
         ],
-        "fingerprint": "1795362475820",
-        "tagManagerUrl": "https://tagmanager.google.com/#/versions/accounts/6406926560/containers/288067548/versions/0?apiLink=version",
+        "fingerprint": "1798208330309",
+        "tagManagerUrl": "https://tagmanager.google.com/#/versions/accounts/6406926560/containers/288067548/versions/5?apiLink=version",
         "customTemplate": [
             {
                 "accountId": "6406926560",
