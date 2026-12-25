@@ -200,6 +200,14 @@ Sprawdzić w heatmapie kliknięć Clarity po zebraniu większej próbki, które 
 **Elementy niedostępne lub niedokończone oraz ich przyczyna:**
 - Przetworzone wartości liczbowe w **Eksploracji lejka** i **Eksploracji swobodnej CTA** dla testów z `25.12.2026` oraz oznaczenie `generate_lead` gwiazdką w zakładce administracyjnej *Ostatnie zdarzenia* — przyczyna: standardowe opóźnienie przetwarzania danych przez GA4 (24–48h) po publikacji poprawionego kontenera GTM v5 w dniu `25.12.2026`. Kompletny odbiór wszystkich 5 zdarzeń poza Preview udokumentowano w GA4 Realtime (`dowody/ga4-realtime-zdarzenia-1.png`, `dowody/ga4-realtime-zdarzenia-2.png`).
 
+**Pytania badawcze przypisane do narzędzi (Spotkanie 4):**
+
+| Narzędzie | Pytanie, na które odpowiada |
+|---|---|
+| **GA4** | Ilu użytkowników przeszło kolejne etapy lejka (`page_view → form_start → generate_lead`) i które lokalizacje CTA były klikane najczęściej? |
+| **Meta** | Kto spełnia warunki ponownego dotarcia na LP z ostatnich 30 dni i kto powinien zostać wykluczony po wysłaniu formularza (`Lead`)? |
+| **Clarity** | Jakie zachowanie podczas korzystania z LP (np. *dead clicks*, miejsce zawahania) wskazuje na możliwy problem UX? |
+
 **Podział pracy i wkład każdej osoby:**
 - **Filip Czech:** Konfiguracja kont i narzędzi (GTM, GA4, Cookiebot, Microsoft Clarity, Meta Pixel i grupa remarketingowa), publikacja GitHub Pages, wykonanie testów końcowych w Tag Assistant, GA4 Realtime, Meta Pixel Helper i Clarity.
 - **Mateusz Nowak:** Współpraca przy projektowaniu briefu, makiety, weryfikacji wymagań formularza/UX oraz przeglądzie dokumentacji i testów.
